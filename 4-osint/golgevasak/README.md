@@ -2,7 +2,7 @@
 
 **Kategori:** OSINT · **Puan:** 300 · **Dosya:** [OKU_BENI.txt](dosyalar/OKU_BENI.txt)
 
-> Dün gece Adli Bilişim Topluluğu'nun arşiv sunucusunda tek bir dosya kaldı: bir fidye notu. Saldırganlar kendilerine Gölgevaşak diyor ve paneli olan "profesyonel" bir ekip gibi davranıyor. Profesyoneller de hata yapar. Panele giriş anahtarını bul. Bayrak biçimi: CTF{anahtar}
+> Dün gece ABT'nin arşiv sunucusunda tek bir dosya kaldı: bir fidye notu. Saldırganlar kendilerine Gölgevaşak diyor ve paneli olan "profesyonel" bir ekip gibi davranıyor. Profesyoneller de hata yapar. Panele giriş anahtarını bul. Bayrak biçimi: CTF{anahtar}
 
 ## Çözüm
 
