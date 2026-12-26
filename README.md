@@ -61,12 +61,19 @@ Flag biçimi: `CTF{...}`
 | [İşler Büyüyor](5-web/isler-buyuyor/) | 200 |
 | [Terfi](5-web/terfi/) | 300 |
 
+### Forensics
+
+| Soru | Puan |
+|---|---|
+| [Eski Usul](6-forensics/eski-usul/) | 100 |
+| [Kulak Misafiri](6-forensics/kulak-misafiri/) | 200 |
+
 ### MISC
 
 | Soru | Puan |
 |---|---|
-| [BaşkanOS](6-misc/baskanos/) | 100 |
-| [Yenilmez](6-misc/yenilmez/) | 200 |
+| [BaşkanOS](7-misc/baskanos/) | 100 |
+| [Yenilmez](7-misc/yenilmez/) | 200 |
 
 ## Kullanılan araçlar
 
@@ -76,6 +83,7 @@ Flag biçimi: `CTF{...}`
 - [CrackStation](https://crackstation.net) — hash kırma
 - [HexEd.it](https://hexed.it) — hex editör
 - Audacity / Sonic Visualiser — ses ve spektrogram
+- [Wireshark](https://www.wireshark.org) — ağ trafiği (pcap) analizi
 - Tarayıcı geliştirici araçları (F12, Ctrl+U)
 - `exiftool`, `binwalk`, `ffmpeg`, `xxd`
 
